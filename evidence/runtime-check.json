@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "version": "1.1.0",
+  "environment": "security-lab",
+  "checks": 7,
+  "scope": "health, identity, 4 valid transactions, 1 invalid input",
+  "secret_checks": "PASS",
+  "hardening": {
+    "uid": 10001,
+    "app_write_denied": true,
+    "tmp_write": "PASS",
+    "read_only_rootfs": true,
+    "cap_drop": [
+      "ALL"
+    ],
+    "no_new_privileges": true
+  },
+  "image_id": "sha256:2b20ce8a6a0b3e82ca7ad6362856673da29c70d4388d5cbcd39b8a07ef6a8cee",
+  "checked_at": "2026-12-21T11:32:53.768059+00:00"
+}

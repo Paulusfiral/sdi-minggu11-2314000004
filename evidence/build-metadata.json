@@ -1,0 +1,9 @@
+{
+  "image_id": "sha256:2b20ce8a6a0b3e82ca7ad6362856673da29c70d4388d5cbcd39b8a07ef6a8cee",
+  "config_id": "sha256:04d1e7824014e8a03bd184c9e0fcfa59ca05e1812f5a7829d32ad1f31fe74a9f",
+  "version": "1.1.0",
+  "tag": "sdi-m11:1.1.0",
+  "archive_sha256": "83f6e607e0250f7de49a07d00507e57ccb480780e31fe8b4efb9d92c0a1aade2",
+  "source_sha256": "6bde809b0d5d2da466cf8b9b35bcb09da0466b92e0f02c006dab2ef082eb842b",
+  "built_at": "2026-12-21T11:26:31.426124+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "image_id": "sha256:2b20ce8a6a0b3e82ca7ad6362856673da29c70d4388d5cbcd39b8a07ef6a8cee",
+  "config_id": "sha256:04d1e7824014e8a03bd184c9e0fcfa59ca05e1812f5a7829d32ad1f31fe74a9f",
+  "version": "1.1.0",
+  "tag": "sdi-m11:1.1.0",
+  "archive_sha256": "83f6e607e0250f7de49a07d00507e57ccb480780e31fe8b4efb9d92c0a1aade2",
+  "source_sha256": "6bde809b0d5d2da466cf8b9b35bcb09da0466b92e0f02c006dab2ef082eb842b",
+  "built_at": "2026-12-21T11:26:31.426124+00:00",
+  "scanned_at": "2026-12-21T11:27:31.301175+00:00",
+  "scanner": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
+  "tool_info": "Version: 0.76.2\nVulnerability DB:\n  Version: 2\n  UpdatedAt: 2026-12-21 07:15:08.720594291 +0000 UTC\n  NextUpdate: 2026-12-22 07:15:08.720594151 +0000 UTC\n  DownloadedAt: 2026-12-21 11:22:09.463327973 +0000 UTC",
+  "report_sha256": "7d64f21cf90e5cda8d8da01a154dbcdc24db8777fff02a5006f401115beb1f36",
+  "sbom_sha256": "8f1f306df6dfef61e2ba0ad2e12e8ecf6b7a78d85db66fd4da5a23c5b02d78c9"
+}
